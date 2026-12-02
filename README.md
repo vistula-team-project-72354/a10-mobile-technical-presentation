@@ -7,12 +7,13 @@ Vistula University, Team Project IT. Basic track (grade 3.0). Study Tasks is a w
 | Student | ID | GitHub | Assigned presentation work |
 | --- | --- | --- | --- |
 | Denys Rybka | 71661 | [vistula-team-project-71661](https://github.com/vistula-team-project-71661) | Flutter foundations, API architecture, SQL, successful edit and restart walkthroughs |
-| Kateryna Kalyna | 72354 | Pending | Lifecycle, errors, mobile testing, signing and store release, timeout and build exercises |
+| Kateryna Kalyna | 72354 | [vistula-team-project-72354](https://github.com/vistula-team-project-72354) | Lifecycle, errors, mobile testing, signing and store release, timeout and build exercises |
 
 ## Submission links
-- [GitHub repository](https://github.com/vistula-team-project-71661/a10-mobile-technical-presentation)
-- [PowerPoint presentation (.pptx)](https://github.com/vistula-team-project-71661/a10-mobile-technical-presentation/blob/main/presentation.pptx)
+- [GitHub repository](https://github.com/vistula-team-project-72354/a10-mobile-technical-presentation)
+- [PowerPoint presentation (.pptx)](https://github.com/vistula-team-project-72354/a10-mobile-technical-presentation/blob/main/presentation.pptx)
 - YouTube recording — pending
+- Shared team repository by Denys Rybka (71661): [vistula-team-project-71661/a10-mobile-technical-presentation](https://github.com/vistula-team-project-71661/a10-mobile-technical-presentation)
 
 ## Learning objectives
 - Explain what Dart shares and what Android and iOS still own.
